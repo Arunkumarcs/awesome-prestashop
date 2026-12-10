@@ -79,6 +79,7 @@ Prestashop 1.7:
 | *Manufacturers Block Brand Logo* | `1.7` | Free | [PrestaShop Forums](https://www.prestashop.com/forums/topic/354873-free-module-manufacturers-block-with-brand-logo/) | **-** | [MyPresta](https://mypresta.eu) |
 | *Product Countdown* | `1.7` | Free | [PrestaShop Forums](https://www.prestashop.com/forums/topic/568613-free-module-product-countdown-ps-151617/) | **-** | [MyPresta](https://mypresta.eu) |
 | *Brands on FO* | `1.7` | Free | **-** | [GitHub](https://github.com/eliasrodeloso/dt_brands) | [GitHub/eliasrodeloso](https://github.com/eliasrodeloso) |
+| [OxPay Crypto Gateway](https://oxwallet.app/oxpay) | 8.x, 9.x | Free (MIT) | [oxwallet.app/oxpay](https://oxwallet.app/oxpay) | [GitHub](https://github.com/Oxchanger/oxpay-prestashop) | OxWallet / OxLabs |
 
 ## Communities
 
